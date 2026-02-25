@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project | Portfolio</title>
+    <link rel="stylesheet" href="./css/common.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/contact.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h2 class="logo">Kashish Dhami</h2>
+
+        <!-- Hamburger checkbox -->
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav-bar">
+          <ul class="nav-links">
+            <li><a href="./index.html" class="home">Home</a></li>
+            <li><a href="./about.html" class="about">About</a></li>
+            <li><a href="./skill.html" class="skills">Skills</a></li>
+            <li><a href="./project.html" class="project">Project</a></li>
+            <li><a href="./contact.html" class="contacts">Contacts</a></li>
+          </ul>
+        </nav>
+
+        <!-- Overlay backdrop - clicking this closes menu -->
+        <label for="nav-toggle" class="overlay"></label>
+
+        <!-- Overlay menu panel -->
+        <div class="overlay-menu">
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./skill.html">Skills</a></li>
+            <li><a href="./project.html">Project</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-header">
+        <div class="container">
+          <h1><span>Get in</span> Touch</h1>
+          <p>
+            Feel free <span>to</span> reach <span>out for</span> collaboration,
+            opportunities, <span>or any</span> queries. I would love
+            <span>to connect!</span>
+          </p>
+        </div>
+      </section>
+      
+      <!-- contact form -->
+      <section class="contact-form-wrapper">
+        <div class="container">
+          <h2>Send messages</h2>
+
+          <form id="contact-form" action="#" method="post">
+            <div class="form-group">
+              
+              <input type="text" id="first-name" name="first-name" placeholder="First Name" />
+            </div>
+
+            <div class="form-group">
+              
+              <input type="text" id="last-name" name="last-name" placeholder="Last Name" required />
+            </div>
+
+            <div class="form-group">
+              
+              <input type="email" id="email" name="email" placeholder="Email Address" />
+            </div>
+
+            <div class="form-group">
+              
+              <input
+                id="message"
+                name="message"
+                
+                placeholder="Message"
+                required
+              >
+            </div>
+
+            <button type="submit" class="btn-primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="contact-info">
+        <div class="container">
+          <p><strong>Contact no:</strong> 000909000</p>
+          <p><strong>Email:</strong> kashdhami74@gmail.com</p>
+
+          <div class="icons">
+            <a href="https://www.linkedin.com/in/kashish-dhami-7b593a37a/"
+              ><img src="./Images/linkedin.png" alt="linkedin"
+            /></a>
+            <a href="https://github.com/codebykashish"
+              ><img src="./Images/discord.png" alt="discord"
+            /></a>
+            <a href="mailto:kashdhami74@gmail.com"
+              ><img src="./Images/email.png" alt="email"
+            /></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <footer class="site-footer">
+      <hr />
+      <div class="container">
+        <p>© 2025 Kashish Dhami</p>
+      </div>
+    </footer>
+  </body>
+</html>

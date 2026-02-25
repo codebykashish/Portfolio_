@@ -1,0 +1,219 @@
+.nav-links .project{
+    color: #ffffff;
+    text-decoration: underline ;
+}
+
+
+.project-intro .container{
+    padding: 40px 0px 0px 0px;
+}
+
+.project-intro .project-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.project-intro h1{
+    font-size: 32px;
+    font-weight: bold;   
+    
+}
+
+.project-content h2{
+font-size: 24px;
+font-weight: 600;
+}
+
+.project-content p{
+    color: #B3B3B3;
+    font-size: 18px;
+    font-weight: 400;
+    padding: 0px 100px 0px 0px;
+}
+
+
+/* key feature */
+.project-feature h2{
+    font-size: 24px;
+    font-weight: 600;
+    padding: 79px 0px 30px 0px;
+}
+
+
+.project-feature ul{
+    font-size: 18px;
+    font-weight: 400;
+    color: #B3B3B3;
+    padding: 0px 0px 88px 0px;
+}
+
+/* snapshot */
+
+.project-gallery h3{
+    font-size: 24px;
+    font-weight: 600;
+    color: #FFFFFF;
+    padding: 0px 0px 30px 0px;
+
+}
+
+.gallery-grid{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 5px;
+    padding: 0px 0px 79px 0px;
+}
+
+.gallery-grid img{
+    width: 184px;
+    height: 356px;
+}
+
+.gallery-grid .third{
+    width: 351px;
+    height: 341px;
+}
+
+/* project-link */
+.project-links .container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.project-links p{
+    font-size: 24px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+.project-image {
+    width: 40px;
+    height: 40px;
+}
+
+.project-image img{
+    width: 100%;
+    height: 100%;
+}
+
+
+@media (max-width: 430px) {
+  .project-intro .project-card {
+    flex-direction: column;      /* Stack items vertically */
+    align-items:center;         /* Center horizontally */
+    gap: 20px;                   /* Space between image and paragraph */
+  }
+
+  .project-intro .project-card .project-img {
+    order: -1;                   /* Move image above the text */
+    width: 30%;                  /* Optional: make it smaller on mobile */
+  }
+
+  .project-intro .project-card .project-img img {
+    width: 100%;
+    height: auto;                /* Maintain aspect ratio */
+  }
+
+
+
+  .nav-links .project{
+    color: #ffffff;
+    text-decoration: underline ;
+}
+
+
+.project-intro .container{
+    padding: 20px 0px 0px 0px;
+}
+
+
+.project-intro h1{
+    font-size: 20px;
+    font-weight: bold;   
+    
+}
+
+.project-content h2{
+font-size: 14px;
+font-weight: 600;
+}
+
+.project-content p{
+    color: #B3B3B3;
+    font-size: 13px;
+    font-weight: 400;
+    padding: 0px 0px 0px 0px;
+}
+
+.project-img h2{
+    font-size: 14px;
+}
+
+/* key feature */
+.project-feature h2{
+    font-size: 14px;
+    font-weight: 600;
+    padding: 40px 0px 20px 0px;
+}
+
+
+.project-feature ul{
+    font-size: 12px;
+    font-weight: 400;
+    color: #B3B3B3;
+    padding: 0px 0px 44px 0px;
+}
+
+/* snapshot */
+
+.project-gallery h3{
+    font-size: 14px;
+    font-weight: 600;
+    color: #FFFFFF;
+    padding: 0px 0px 30px 0px;
+
+}
+
+.gallery-grid{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 5px;
+    padding: 0px 0px 40px 0px;
+}
+
+.gallery-grid img{
+    width: 47px;
+    height: 89px;
+}
+
+.gallery-grid .third{
+    width: 100px;
+    height: 90px;
+}
+
+/* project-link */
+.project-links .container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.project-links p{
+    font-size: 14px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+
+
+
+}
+
+ 

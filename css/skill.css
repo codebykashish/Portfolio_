@@ -1,0 +1,340 @@
+.skill-intro h1{
+font-size:32px;
+font-weight: bold;
+color: #FFFFFF;
+padding: 50px 0px 23px 0px;
+}
+
+.nav-links .skills{
+    color: #ffffff;
+    text-decoration: underline ;
+}
+
+.skill-intro p{
+    font-size: 20px;
+    font-weight: 400;
+    color: #B3B3B3;
+    padding: 0px 120px 0px 0px;
+}
+
+.container h2{
+font-size: 28px;
+font-weight: 600;
+color: #FFFFFF;
+}
+
+
+/* technical skills */
+
+.technical-skills h2{
+padding: 79px 0px 40px 0px;
+}
+
+.container .skill-cards{
+    max-width: 788px;
+    margin: auto;
+    
+}
+.container .skill-cards{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px 0px 0px;
+}
+
+.skill-card{
+    width: 215px;
+    height: 188px;
+    background-color: #1E1E1E;
+    border-radius: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    text-align: center;
+}
+.skill-card:hover{
+    width: 215px;
+    height: 188px;
+    background-color: #383838;
+    border-radius: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    text-align: center;
+}
+
+.skill-card h3{
+font-size: 15px;
+font-weight: 600;
+color: #FFFFFF;
+padding: 0px 0px 20px 0px;
+}
+
+.skill-card p{
+    color: #B3B3B3;
+    font-weight: 400px;
+    font-size: 12px;
+}
+
+/* tools and technologies */
+
+.tools-section h2{
+    padding: 79px 0px 40px 0px;
+}
+
+.tools-section .container .tools-grid{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+     max-width: 788px;
+    margin: auto;
+    padding: 0px 0px 79px 0px;
+}
+
+/* soft-skills */
+
+.soft-skills li{
+    list-style: none;
+    font-size: 15px;
+    color: #E5E5E5;
+    font-weight: 600px;
+}
+
+.soft-list .first{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    max-width: 788px;
+    padding: 40px 0px 32px 0px;
+    
+}
+
+
+.soft-list li{
+    background-color: #1E1E1E;
+    width:182px;
+    height: 64px;
+    border-radius: 24px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 0px 12px;
+}
+
+.soft-list li:hover{
+    background-color: #383838;
+    width:182px;
+    height: 64px;
+    border-radius: 24px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 0px 12px;
+}
+
+
+.soft-list .second{
+    display: flex;
+     flex-direction: row;
+    justify-content: space-between;
+    max-width: 388px;
+    padding: 0px 0px 79px 0px;
+}
+
+/* buttons */
+.btn{
+margin: 0px 20px 0px 0px;
+}
+
+.skills-btn{
+    font-size: 12px;
+}
+
+
+/* Mobile design */
+    
+@media (max-width: 430px){
+    .skill-intro h1{
+font-size:20px;
+font-weight: bold;
+color: #FFFFFF;
+padding: 37px 0px 13px 0px;
+}
+
+.nav-links .skills{
+    color: #ffffff;
+    text-decoration: underline ;
+}
+
+.skill-intro p{
+    font-size: 12px;
+    font-weight: 400;
+    color: #B3B3B3;
+    padding: 0px;
+}
+
+.container h2{
+font-size: 20px;
+font-weight: 600;
+color: #FFFFFF;
+}
+
+
+/* technical skills */
+
+.technical-skills h2{
+padding: 40px 0px 18px 0px;
+}
+
+.container .skill-cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px 0px 0px;
+    gap: 30px;
+}
+
+.skill-card{
+    width: 200px;
+    height: 180px;
+    background-color: #1E1E1E;
+    border-radius: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    text-align: center;
+}
+.skill-card:hover{
+    width: 200px;
+    height: 180px;
+    background-color: #383838;
+    border-radius: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    text-align: center;
+}
+
+.skill-card h3{
+font-size: 12px;
+font-weight: 600;
+color: #FFFFFF;
+padding: 0px 0px 20px 0px;
+}
+
+.skill-card p{
+    color: #B3B3B3;
+    font-weight: 400px;
+    font-size: 10px;
+}
+
+/* tools and technologies */
+
+.tools-section h2{
+    padding: 40px 0px 40px 0px;
+}
+
+.tools-grid div{
+    width: 55px;
+    height: 55px;
+}
+
+.tools-grid div img{
+width: 100%;
+height: 100%;
+}
+
+.tools-section .container .tools-grid{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+     max-width: 220px;
+    margin: auto;
+    padding: 0px 0px 40px 0px;
+}
+
+/* soft-skills */
+
+.soft-skills li{
+    list-style: none;
+    font-size: 10px;
+    color: #E5E5E5;
+    font-weight: 600px;
+}
+
+.soft-list .first{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    max-width: 788px;
+    padding: 40px 0px 32px 0px;
+    gap: 10px;
+    
+}
+
+
+.soft-list li{
+    background-color: #1E1E1E;
+    width:182px;
+    height: 50px;
+    border-radius: 24px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 0px 12px;
+}
+
+.soft-list li:hover{
+    background-color: #383838;
+    width:182px;
+    height: 50px;
+    border-radius: 24px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 0px 12px;
+}
+
+
+.soft-list .second{
+    display: flex;
+     flex-direction: row;
+    justify-content: space-between;
+    max-width: 388px;
+    padding: 0px 0px 40px 0px;
+    gap: 10px;
+
+}
+
+/* buttons */
+.btn{
+margin: 0px 10px 0px 0px;
+}
+.skills-btn{
+    font-size: 8px;
+}
+}

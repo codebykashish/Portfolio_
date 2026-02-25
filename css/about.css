@@ -1,0 +1,347 @@
+.about-section .container{
+    padding: 50px 0px 0px 0px;
+}
+
+.about-section .container .intro{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 0px 18px 0px;
+}
+
+.nav-links .about{
+    color: #ffffff;
+    text-decoration: underline ;
+}
+
+.container h2{
+    color: #FFFFFF;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.about-text h1{
+   font-size: 32px;
+   font-weight: bold;
+   
+}
+
+.about-text > p{
+    color: #E5E5E5;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 5px 0px 0px 0px;
+
+}
+
+.about-text .description{
+    font-size: 14px;
+    font-weight: 400;
+    color: #B3B3B3;
+    padding: 25px 175px 0px 0px;
+}
+
+/* Image */
+.about-image{
+    width: 450px;
+    height: 200px;
+}
+
+.about-image img{
+    width: 100%;
+    height: 100%;
+}
+
+/* journey */
+
+.journey-section .container h2{
+    font-size: 28px;
+    font-weight: 600;
+    color: #FFFFFF;
+    padding: 10px 0px 0px 0px;
+}
+
+.journey-section .container p{
+font-size: 16px;
+font-weight: 400;
+color:#B3B3B3;
+padding:28px 100px 0px 0px;
+}
+
+/* education */
+.education-section .container{
+    padding: 79px 0px 0px 0px;
+}
+.education-section .container strong{
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.education-section span{
+    font-size: 14px;
+    color: #B3B3B3;
+    font-weight: 400;
+}
+.education-section .first{
+    padding: 25px 0px 28px 0px;
+}
+
+
+/* Belief-cards section */
+.beliefs-section .container{
+    padding: 79px 0px 0px 0px;
+}
+.beliefs-section .container .cards{
+    max-width: 888px;
+    padding: 42px 0px 0px 0px;
+}
+.container .belief-cards{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.belief-card{
+    width: 215px;
+    height: 188px;
+    background-color: #1E1E1E;
+    border-radius: 29px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    text-align: center;
+}
+
+/* hover */
+
+.belief-card:hover{
+    width: 215px;
+    height: 188px;
+    background-color: #383838;
+    border-radius: 29px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    text-align: center;
+}
+
+.belief-card h3{
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 0px 0px 17px 0px;
+
+}
+
+.belief-card p{
+    color: #B3B3B3;
+    font-size: 16px;
+}
+
+
+/* beyond academics */
+
+.beyond-academics .container{
+    padding: 79px 0px 0px 0px;
+}
+
+.beyond-academics p{
+    font-size: 14px;
+    color: #B3B3B3;
+    padding: 20px 100px 0px 0px;
+}
+
+.about-btns .container{
+    padding: 79px 0px 0px 0px;
+}
+
+/* button */
+.about-btns .btn{
+    margin: 0px 10px 0px 0px;
+}
+
+/* Mobile design */
+@media (max-width: 430px){
+    .about-section .container{
+    padding: 50px 0px 0px 0px;
+}
+
+.about-section .container .intro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+}
+
+.about-section .container h1{
+font-size: 20px;
+font-weight: bold;
+}
+.nav-links .about{
+    color: #ffffff;
+    text-decoration: underline ;
+}
+
+.container h2{
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 20px 0px 0px 0px;
+}
+
+.about-text > p{
+    color: #E5E5E5;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 5px 0px 0px 0px;
+
+}
+
+.about-text .description{
+    font-size: 12px;
+    font-weight: 400;
+    color: #B3B3B3;
+    padding: 22px 0px 0px 0px;
+}
+
+/* Image */
+.about-image{
+    width: 144px;
+    height: 175px;
+}
+
+.about-image img{
+    width: 100%;
+    height: 100%;
+    padding: 40px 0px 0px 0px;
+}
+
+/* journey */
+.journey-section .container{
+    padding: 30px 0px 0px 0px;
+}
+.journey-section .container h2{
+    font-size: 14px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+.journey-section .container p{
+font-size: 14px;
+font-weight: 400;
+color:#B3B3B3;
+padding:11px 0px 0px 0px;
+}
+
+/* education */
+.education-section .container{
+    padding: 40px 0px 0px 0px;
+}
+
+
+.education-section .container strong{
+    font-weight: bold;
+    color: #FFFFFF;
+    font-size: 12px;
+}
+
+.education-section span{
+    font-size: 12px;
+    color: #B3B3B3;
+    font-weight: 400;
+}
+.education-section .first{
+    padding: 10px 0px 10px 0px;
+}
+
+
+/* Belief-cards section */
+.beliefs-section .container{
+    padding: 40px 0px 0px 0px;
+}
+.beliefs-section .container .cards{
+    
+    padding: 26px 0px 0px 0px;
+}
+.container .belief-cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 34px;
+}
+
+.belief-card{
+    width: 189px;
+    height: 171px;
+    background-color: #1E1E1E;
+    border-radius: 29px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    text-align: center;
+}
+
+/* hover */
+
+.belief-card:hover{
+    width: 189px;
+    height: 171px;
+    background-color: #383838;
+    border-radius: 29px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    text-align: center;
+}
+
+.belief-card h3{
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 0px 0px 15px 0px;
+
+}
+
+.belief-card p{
+    color: #B3B3B3;
+    font-size: 10px;
+}
+
+
+/* beyond academics */
+
+.beyond-academics .container{
+    padding: 40px 0px 0px 0px;
+}
+
+.beyond-academics p{
+    font-size: 14px;
+    color: #B3B3B3;
+    padding: 20px 0px 0px 0px;
+}
+
+.about-btns .container{
+    padding: 40px 0px 0px 0px;
+}
+
+/* button */
+
+.about-btns{
+    font-size: 8px;
+}
+
+.about-btns .btn{
+    margin: 0px 5px 0px 0px;
+}
+}

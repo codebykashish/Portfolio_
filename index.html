@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home|Portfolio</title>
+    <link rel="stylesheet" href="./css/common.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/home.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h2 class="logo">Kashish Dhami</h2>
+
+        <!-- Hamburger checkbox -->
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav-bar">
+          <ul class="nav-links">
+            <li><a href="./index.html" class="home">Home</a></li>
+            <li><a href="./about.html" class="about">About</a></li>
+            <li><a href="./skill.html" class="skills">Skills</a></li>
+            <li><a href="./project.html" class="project">Project</a></li>
+            <li><a href="./contact.html" class="contacts">Contacts</a></li>
+          </ul>
+        </nav>
+
+        <!-- Overlay backdrop - clicking this closes menu -->
+        <label for="nav-toggle" class="overlay"></label>
+
+        <!-- Overlay menu panel -->
+        <div class="overlay-menu">
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./skill.html">Skills</a></li>
+            <li><a href="./project.html">Project</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- hero section -->
+      <section class="hero">
+        <div class="container">
+          <div class="text-contain">
+            <div class="hero-text">
+              <h1>Hi, I am Kashish Dhami</h1>
+              <h2>Student Developer & UI/UX Designer</h2>
+
+              <p>
+                Computer Science student specializing in AI, passionate about
+                building clean, modern web interfaces and creative digital
+                experiences.
+              </p>
+            </div>
+
+            <!-- button -->
+            <div class="hero-actions">
+              <div class="btns">
+                <a href="./project.html" class="btn">View Projects</a>
+                <a
+                  href="https://drive.google.com/file/d/1m65fK4No9NM-UvAzo48v9DUql0zX2hMa/view?usp=drivesdk"
+                  class="btn btn-outline"
+                  >View CV</a
+                >
+              </div>
+
+              <!-- Social Media icons -->
+              <div class="icons">
+                <div class="upper">
+                  <a href="https://www.linkedin.com/in/kashish-dhami-7b593a37a/"
+                    ><img src="./Images/linkedin.png" alt="linkedin"
+                  /></a>
+                  <a href="https://github.com/codebykashish"
+                    ><img src="./Images/discord.png" alt="discord"
+                  /></a>
+                  <a href="mailto:kashdhami74@gmail.com"
+                    ><img src="./Images/email.png" alt="email"
+                  /></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- banner image -->
+          <div class="hero-img">
+            <img src="./Images/home.png" alt="an animated school student" />
+          </div>
+        </div>
+        <hr />
+      </section>
+
+      <!-- Info card section -->
+      <section class="info-cards">
+        <div class="container">
+          <!-- about me card -->
+          <article class="info-card">
+            <h3>About me</h3>
+            <p>
+              I am a Computer Science student pursuing a BSc (Hons) in
+              Artificial Intelligence at Sunway College Nepal, with a strong
+              interest in combining technology and design to create meaningful
+              digital experiences.
+            </p>
+
+            <a href="./about.html">Read More →</a>
+          </article>
+
+          <!-- Education -->
+          <article class="info-card">
+            <h3>Education</h3>
+
+            <p class="education">
+              <strong>
+                BSc (Hons) Computer Science with Artificial Intelligence </strong
+              ><br />
+              <span>Sunway College Nepal (2025 – Present)</span>
+            </p>
+
+            <p>
+              <strong>High School (2022 – 2024)</strong><br />
+              GPA: 3.62<br />
+              <span>Sudhur Paschimanchal Academy</span>
+            </p>
+          </article>
+
+          <!-- skills -->
+          <article class="info-card">
+            <h3>Skills</h3>
+            <p>
+              My skill set focuses on programming, web development, and applying
+              user-centered design principles through academic learning and
+              hands-on practice.
+            </p>
+
+            <a href="./skill.html">View More →</a>
+          </article>
+
+          <!-- digital learning -->
+          <article class="info-card">
+            <h3>Digital Learning</h3>
+            <p>
+              I actively engage in independent learning through online courses,
+              earning certificates that enhance my skills and support the
+              development of my personal portfolio.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- project -->
+      <section class="featured-project">
+        <div class="container">
+          <article class="project-card">
+            <div class="project-intro">
+              <h3>Project</h3>
+              <img src="./Images/DisasterWise.png" alt="disaster wise logo" />
+              <h3 class="title">DisasterWise</h3>
+            </div>
+
+            <div class="project-description">
+              <h4>My Hackathon Project</h4>
+              <p>
+                DisasterWise is an offline-first disaster preparedness and
+                navigation web app designed to support people during emergencies
+                when internet connectivity is unavailable. It provides offline
+                maps, emergency routing, and essential safety guidance, helping
+                users locate nearby hospitals, police stations, NGOs, and
+                emergency services using GPS-based location. Built with a strong
+                focus on the Nepal context, DisasterWise aims to reduce panic,
+                improve preparedness, and offer reliable support when digital
+                infrastructure fails.
+              </p>
+
+              <a href="./project.html">View More →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- contact -->
+      <section class="contact-me">
+        <div class="container">
+          <h2>Contact Me:</h2>
+          <div class="icons">
+            <a href="https://www.linkedin.com/in/kashish-dhami-7b593a37a/"
+              ><img src="./Images/linkedin.png" alt="linkedin"
+            /></a>
+            <a href="https://github.com/codebykashish"
+              ><img src="./Images/discord.png" alt="discord"
+            /></a>
+            <a href="mailto:kashdhami74@gmail.com"
+              ><img src="./Images/email.png" alt="email"
+            /></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <hr />
+      <div class="container">
+        <p>© 2025 Kashish Dhami</p>
+      </div>
+    </footer>
+  </body>
+</html>
